@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem-001-Print-Name/Problem-001-Print-Name.vcxproj" Id="20b44a0e-22ad-4493-91cb-04868ed6af98" />
+</Solution>
