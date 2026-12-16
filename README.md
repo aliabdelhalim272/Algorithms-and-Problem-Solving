@@ -37,19 +37,19 @@ The main objective is not simply to produce correct results, but to improve the 
 
 ## Problem-Solving Methodology
 
-1\. Understand the problem.
+1. Understand the problem.
 
-2\. Identify inputs and expected outputs.
+2. Identify inputs and expected outputs.
 
-3\. Break the problem into smaller components.
+3. Break the problem into smaller components.
 
-4\. Design focused and reusable functions.
+4. Design focused and reusable functions.
 
-5\. Implement the solution.
+5. Implement the solution.
 
-6\. Test and validate the results.
+6. Test and validate the results.
 
-7\. Review and improve code quality.
+7. Review and improve code quality.
 
 ## Technologies and Tools
 
@@ -76,6 +76,7 @@ Computer Engineering | Programming
 ---
 
 *Building strong programming foundations, one problem at a time.*
+
 
 
 
