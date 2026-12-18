@@ -20,8 +20,8 @@ A personal programming portfolio documenting my journey through the Programming 
 
 | Course | Description | Status |
 |---|---|---|
-| 04 | Algorithms & Problem Solving – Level 1 (Solutions) | In Progress |
-| 05 | Algorithms & Problem Solving – Level 2 | Planned |
+| 04 | Algorithms & Problem Solving – Level 1 (Solutions) | Completed |
+| 05 | Algorithms & Problem Solving – Level 2 | In Progress |
 | 07 | Algorithms & Problem Solving – Level 3 | Planned |
 | 08 | Algorithms & Problem Solving – Level 4 | Planned |
 | 13 | Algorithms & Problem Solving – Level 5 | Planned |
@@ -29,11 +29,9 @@ A personal programming portfolio documenting my journey through the Programming 
 
 ## Current Course
 
-### Course 04 – Algorithms & Problem Solving Level 1 (Solutions)
+### Course 05 - Algorithms & Problem Solving Level 2
 
-This course focuses on revisiting 50 programming problems using structured, modular, and maintainable solutions.
-
-The main objective is not simply to produce correct results, but to improve the quality, readability, reusability, and organization of the code.
+Focused on algorithmic thinking, clean code, and structured C++ solutions.
 
 ## Problem-Solving Methodology
 
@@ -76,6 +74,8 @@ Computer Engineering | Programming
 ---
 
 *Building strong programming foundations, one problem at a time.*
+
+
 
 
 
